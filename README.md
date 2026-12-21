@@ -1,6 +1,8 @@
 # Dry for Zero Seconds — rain starts the second the laundry goes out
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--nenkmaulana98--ops--one--image--rain--starts--the--second--64f79e11-blue)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11)
+[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11/efrendi111094-crypto/makefun-rain-laundry-20261221/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11/leaderboard)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11/efrendi111094-crypto/makefun-rain-laundry-20261221/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11)
 
 Entry for the make.fun bounty **One Image: Rain Starts the Second the Laundry
 Goes Out** (`u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11`),
